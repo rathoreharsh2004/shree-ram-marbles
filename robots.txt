@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rathoreharsh2004.github.io/shree-ram-marbles/sitemap.xml
