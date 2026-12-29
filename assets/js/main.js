@@ -69,6 +69,9 @@
   /* only one video playing at a time */
   var videos = document.querySelectorAll(".film video");
   videos.forEach(function (v) {
+    v.defaultMuted = false;
+    v.muted = false;
+    v.volume = 1;
     v.addEventListener("play", function () {
       videos.forEach(function (o) { if (o !== v) o.pause(); });
     });
